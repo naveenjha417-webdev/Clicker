@@ -35,7 +35,7 @@ This project was created to practice JavaScript fundamentals, DOM manipulation, 
 
 Add a screenshot of your project here.
 
-![Clicker Game Preview](./screenshot.png)
+
 
 ---
 
